@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TEST.md",
+                "file": "ppt_resource_management_system-MGX/docker_deployment_design.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TEST"
+              "title": "docker_deployment_design"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 332.5
   },
   "right": {
     "id": "074d2d80064261e1",
@@ -194,8 +194,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7c89a61925186243",
+  "active": "2f836e336036d381",
   "lastOpenFiles": [
-    "TEST.md"
+    "TEST.md",
+    "ppt_resource_management_system-MGX/system_design.md",
+    "ppt_resource_management_system-MGX/ppt_management_system_prd.md",
+    "ppt_resource_management_system-MGX/file_tree.md",
+    "ppt_resource_management_system-MGX/docker_deployment_design.md",
+    "ppt_resource_management_system-MGX"
   ]
 }
