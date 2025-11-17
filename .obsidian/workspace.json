@@ -11,13 +11,14 @@
             "id": "7c89a61925186243",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "未命名.base",
-                "viewName": "表格"
+                "file": "TEST.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "未命名"
+              "icon": "lucide-file",
+              "title": "TEST"
             }
           }
         ]
@@ -195,10 +196,10 @@
   },
   "active": "7c89a61925186243",
   "lastOpenFiles": [
-    "未命名.canvas",
-    "未命名.base",
     "未命名 1.canvas",
     "2025-11-17.md",
+    "未命名.base",
+    "未命名.canvas",
     "未命名 1.base",
     "TEST.md",
     "assets/TEST/file-20251117200946499.png",
