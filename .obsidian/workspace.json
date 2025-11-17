@@ -11,14 +11,13 @@
             "id": "7c89a61925186243",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "TEST.md",
-                "mode": "source",
-                "source": false
+                "file": "未命名.base",
+                "viewName": "表格"
               },
-              "icon": "lucide-file",
-              "title": "TEST"
+              "icon": "lucide-table",
+              "title": "未命名"
             }
           }
         ]
@@ -196,9 +195,14 @@
   },
   "active": "7c89a61925186243",
   "lastOpenFiles": [
+    "未命名.canvas",
+    "未命名.base",
+    "未命名 1.canvas",
+    "2025-11-17.md",
+    "未命名 1.base",
+    "TEST.md",
     "assets/TEST/file-20251117200946499.png",
     "assets/TEST/file-20251117200427079.png",
-    "TEST.md",
     "assets/TEST/file-20251117200641227.png",
     "ppt_resource_management_system-MGX/docker_deployment_design.md",
     "ppt_resource_management_system-MGX/file_tree.md",
