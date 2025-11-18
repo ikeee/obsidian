@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TEST.md",
+                "file": "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TEST"
+              "title": "推文_西沙群岛珊瑚礁科普讲座_升级版"
             }
           }
         ]
@@ -196,8 +196,13 @@
   },
   "active": "7c89a61925186243",
   "lastOpenFiles": [
-    "2025-11-17.md",
     "TEST.md",
+    "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
+    "ppt_resource_management_system-MGX/docker_deployment_design.md",
+    "ppt_resource_management_system-MGX/file_tree.md",
+    "ppt_resource_management_system-MGX/ppt_management_system_prd.md",
+    "ppt_resource_management_system-MGX/system_design.md",
+    "2025-11-17.md",
     "未命名 1.canvas",
     "未命名.base",
     "未命名.canvas",
@@ -205,10 +210,6 @@
     "assets/TEST/file-20251117200946499.png",
     "assets/TEST/file-20251117200427079.png",
     "assets/TEST/file-20251117200641227.png",
-    "ppt_resource_management_system-MGX/docker_deployment_design.md",
-    "ppt_resource_management_system-MGX/file_tree.md",
-    "ppt_resource_management_system-MGX/ppt_management_system_prd.md",
-    "ppt_resource_management_system-MGX/system_design.md",
     "assets/TEST",
     "assets",
     "ppt_resource_management_system-MGX"
