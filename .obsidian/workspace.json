@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prompts/AI Dictionary.md",
+                "file": "Prompts收集/AI Dictionary.md",
                 "mode": "source",
                 "source": false
               },
@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prompts/Video recorder with live prompting.md",
+                "file": "Prompts收集/AI Dictionary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Video recorder with live prompting"
+              "title": "AI Dictionary"
             }
           }
         ],
@@ -226,10 +226,10 @@
   },
   "active": "f9e44b2f65905409",
   "lastOpenFiles": [
-    "Prompts/AI Dictionary.md",
-    "Prompts/Video recorder with live prompting.md",
+    "Prompts收集/Video recorder with live prompting.md",
+    "Prompts收集/AI Dictionary.md",
     "TEST.md",
-    "Prompts",
+    "Prompts收集",
     "ppt_resource_management_system-MGX/system_design.md",
     "ppt_resource_management_system-MGX/ppt_management_system_prd.md",
     "ppt_resource_management_system-MGX/file_tree.md",
