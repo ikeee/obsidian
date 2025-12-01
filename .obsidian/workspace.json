@@ -11,14 +11,14 @@
             "id": "18401416bcf49756",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/workspace.json",
+                "bFile": ".obsidian/workspace.json",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "推文_西沙群岛珊瑚礁科普讲座_升级版"
+              "icon": "diff",
+              "title": "Diff: workspace.json"
             }
           }
         ]
@@ -194,10 +194,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2f836e336036d381",
+  "active": "6593d7e25f48d809",
   "lastOpenFiles": [
     "Prompts收集/Video recorder with live prompting.md",
     "Prompts收集/AI Dictionary.md",
+    "ppt_resource_management_system-MGX/docker_deployment_design.md",
+    "ppt_resource_management_system-MGX/file_tree.md",
+    "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
+    "README.md",
+    "TEST.md",
+    "banana prompts/优秀学生.md",
     "Prompts收集",
     "Prompts/Video recorder with live prompting.md",
     "Prompts/未命名 1.md",
@@ -215,8 +221,6 @@
     "assets/TEST/file-20251117200946499.png",
     "assets/TEST/file-20251117200427079.png",
     "assets/TEST",
-    "TEST.md",
-    "README.md",
     "banana prompts/assets/优秀学生",
     "banana prompts/3D Q版大学拟人化形象.md",
     "banana prompts/3D Q版风格.md",
@@ -233,10 +237,6 @@
     "banana prompts/迷你 3D 建筑.md",
     "banana prompts/名画人物麦片广告.md",
     "banana prompts/皮克斯3D风格.md",
-    "banana prompts/奇幻水下场景冰棒.md",
-    "banana prompts/全套电商图.md",
-    "banana prompts/人物美化.md",
-    "banana prompts/社交媒体相框融合.md",
     "assets/优秀学生",
     "学校信息设备使用指南/assets/监控视频（教室）查询操作手册",
     "学校信息设备使用指南/assets/教室视频监控查询操作手册",
