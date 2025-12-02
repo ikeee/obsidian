@@ -11,14 +11,14 @@
             "id": "18401416bcf49756",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json"
+              "icon": "lucide-file",
+              "title": "推文_西沙群岛珊瑚礁科普讲座_升级版"
             }
           }
         ]
@@ -194,15 +194,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6593d7e25f48d809",
+  "active": "18401416bcf49756",
   "lastOpenFiles": [
-    "Prompts收集/Video recorder with live prompting.md",
-    "Prompts收集/AI Dictionary.md",
-    "ppt_resource_management_system-MGX/docker_deployment_design.md",
-    "ppt_resource_management_system-MGX/file_tree.md",
-    "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
     "README.md",
     "TEST.md",
+    "推文_西沙群岛珊瑚礁科普讲座_升级版.md",
+    "ppt_resource_management_system-MGX/docker_deployment_design.md",
+    "ppt_resource_management_system-MGX/file_tree.md",
+    "ppt_resource_management_system-MGX/ppt_management_system_prd.md",
+    "ppt_resource_management_system-MGX/system_design.md",
+    "Prompts收集/AI Dictionary.md",
+    "Prompts收集/Video recorder with live prompting.md",
     "banana prompts/优秀学生.md",
     "Prompts收集",
     "Prompts/Video recorder with live prompting.md",
@@ -235,8 +237,6 @@
     "banana prompts/极简主义 3D 插画.md",
     "banana prompts/乐高城市景观.md",
     "banana prompts/迷你 3D 建筑.md",
-    "banana prompts/名画人物麦片广告.md",
-    "banana prompts/皮克斯3D风格.md",
     "assets/优秀学生",
     "学校信息设备使用指南/assets/监控视频（教室）查询操作手册",
     "学校信息设备使用指南/assets/教室视频监控查询操作手册",
